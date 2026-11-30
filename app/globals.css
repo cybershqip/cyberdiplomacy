@@ -24,3 +24,5 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+body { font-family: "Twemoji Country Flags", system-ui, -apple-system, "Segoe UI", sans-serif; }
