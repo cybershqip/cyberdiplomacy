@@ -21,9 +21,9 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-[1600px] px-10">
       <section className="border-b border-slate-800 py-8">
-        <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-400">Inteligjencë strategjike</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.3em] text-red-400">Inteligjencë strategjike</p>
         <h2 className="mt-2 text-3xl font-semibold">Pamja strategjike e Shqipërisë</h2>
-        <p className="mt-2 text-sm text-slate-500">Infrastruktura strategjike, lidhjet dixhitale dhe peizazhi institucional.</p>
+        <p className="mt-2 text-sm text-slate-500">Infrastruktura kritike, institucionet e sigurisë dhe pikat kyçe strategjike të vendit.</p>
       </section>
 
       <section className="py-8">
