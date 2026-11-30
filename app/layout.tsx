@@ -8,7 +8,6 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const metadata: Metadata = {
   title: "CyberDiplomacy",
   description: "Inteligjencë kibernetike dhe gjeopolitike për Shqipërinë",
-  icons: { icon: `${BASE}/logo.png` },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -22,7 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-3 px-10 py-6 text-xs text-slate-400">
             <div className="flex items-center gap-3">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`${BASE}/logo.png`} alt="" className="h-7 w-7 object-contain" />
+              <img src={`${BASE}/logo.svg`} alt="" className="h-7 w-7 object-contain" />
               <span>© {new Date().getFullYear()} CyberDiplomacy. Të gjitha të drejtat e rezervuara.</span>
             </div>
             <span>Burime të hapura (OSINT) · Projekt i pavarur</span>

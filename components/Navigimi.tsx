@@ -18,7 +18,7 @@ export default function Navigimi() {
       <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-4 px-10 py-5">
         <Link href="/" className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${BASE}/logo.png`} alt="CyberDiplomacy" className="h-11 w-11 object-contain" />
+          <img src={`${BASE}/logo.svg`} alt="CyberDiplomacy" className="h-11 w-11 object-contain" />
           <div>
             <p className="text-xl font-semibold tracking-wide text-white">CyberDiplomacy</p>
             <p className="text-xs text-slate-400">Inteligjencë kibernetike dhe gjeopolitike</p>
