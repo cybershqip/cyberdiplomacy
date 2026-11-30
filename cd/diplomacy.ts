@@ -1,0 +1,61 @@
+export type Perfaqesi = { emri: string; flamuri: string };
+
+export const ncsi = { renditja: 1, pikët: 98.33, url: "https://ncsi.ega.ee/ncsi-index/" };
+
+const rendit = (l: Perfaqesi[]) => [...l].sort((a, b) => a.emri.localeCompare(b.emri, "sq"));
+
+export const shtetet: Perfaqesi[] = rendit([
+  { emri: "Arabia Saudite", flamuri: "🇸🇦" },
+  { emri: "Australia", flamuri: "🇦🇺" },
+  { emri: "Austria", flamuri: "🇦🇹" },
+  { emri: "Azerbajxhani", flamuri: "🇦🇿" },
+  { emri: "Belgjika", flamuri: "🇧🇪" },
+  { emri: "Bosnjë e Hercegovinë", flamuri: "🇧🇦" },
+  { emri: "Brazili", flamuri: "🇧🇷" },
+  { emri: "Bullgaria", flamuri: "🇧🇬" },
+  { emri: "Çekia", flamuri: "🇨🇿" },
+  { emri: "Danimarka", flamuri: "🇩🇰" },
+  { emri: "Egjipti", flamuri: "🇪🇬" },
+  { emri: "Emiratet e Bashkuara Arabe", flamuri: "🇦🇪" },
+  { emri: "Franca", flamuri: "🇫🇷" },
+  { emri: "Gjermania", flamuri: "🇩🇪" },
+  { emri: "Greqia", flamuri: "🇬🇷" },
+  { emri: "Holanda", flamuri: "🇳🇱" },
+  { emri: "Hungaria", flamuri: "🇭🇺" },
+  { emri: "Indonezia", flamuri: "🇮🇩" },
+  { emri: "Izraeli", flamuri: "🇮🇱" },
+  { emri: "Italia", flamuri: "🇮🇹" },
+  { emri: "Japonia", flamuri: "🇯🇵" },
+  { emri: "Kanadaja", flamuri: "🇨🇦" },
+  { emri: "Katari", flamuri: "🇶🇦" },
+  { emri: "Kenia", flamuri: "🇰🇪" },
+  { emri: "Kina", flamuri: "🇨🇳" },
+  { emri: "Kosova", flamuri: "🇽🇰" },
+  { emri: "Kroacia", flamuri: "🇭🇷" },
+  { emri: "Kuvajti", flamuri: "🇰🇼" },
+  { emri: "Mali i Zi", flamuri: "🇲🇪" },
+  { emri: "Maqedonia e Veriut", flamuri: "🇲🇰" },
+  { emri: "Mbretëria e Bashkuar", flamuri: "🇬🇧" },
+  { emri: "Polonia", flamuri: "🇵🇱" },
+  { emri: "Rumania", flamuri: "🇷🇴" },
+  { emri: "Rusia", flamuri: "🇷🇺" },
+  { emri: "Selia e Shenjtë", flamuri: "🇻🇦" },
+  { emri: "Serbia", flamuri: "🇷🇸" },
+  { emri: "Shtetet e Bashkuara të Amerikës", flamuri: "🇺🇸" },
+  { emri: "Sllovakia", flamuri: "🇸🇰" },
+  { emri: "Sllovenia", flamuri: "🇸🇮" },
+  { emri: "Spanja", flamuri: "🇪🇸" },
+  { emri: "Suedia", flamuri: "🇸🇪" },
+  { emri: "Turqia", flamuri: "🇹🇷" },
+  { emri: "Ukraina", flamuri: "🇺🇦" },
+  { emri: "Zvicra", flamuri: "🇨🇭" },
+]);
+
+export const organizatat: Perfaqesi[] = rendit([
+  { emri: "Bashkimi Evropian", flamuri: "🇪🇺" },
+  { emri: "Këshilli i Evropës", flamuri: "🏛️" },
+  { emri: "NATO", flamuri: "🛡️" },
+  { emri: "OKB", flamuri: "🇺🇳" },
+  { emri: "OSBE", flamuri: "🏛️" },
+  { emri: "UNESCO", flamuri: "🇺🇳" },
+]);
